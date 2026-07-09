@@ -1,0 +1,8 @@
+#ifndef RETURN_CODES_H
+#define RETURN_CODES_H
+
+#define RETURN_SUCCESS 0
+#define RETURN_OUT_OF_MEMORY 1
+#define RETURN_ERROR 2
+
+#endif // RETURN_CODES_H

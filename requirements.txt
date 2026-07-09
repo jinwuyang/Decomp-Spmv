@@ -1,0 +1,7 @@
+ssgetpy
+scipy
+matplotlib
+seaborn
+matplotlib-label-lines
+rich
+ssgetpy
